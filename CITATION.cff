@@ -2,14 +2,24 @@ cff-version: 1.2.0
 message: "If you use this integration architecture or schemas, please cite this repository."
 title: "MA Open Justice & Public Prosperity Integration Observatory"
 version: 1.0.0
-date-released: 2026-11-23
+date-released: "2026-11-23"
 license: MIT
 authors:
-  - family-names: "Mustafa"
-    given-names: "Cecep"
+  - family-names: Mustafa
+    given-names: Cecep
+    orcid: "https://orcid.org/0000-0003-0037-497X"
+    affiliation: "Indonesian Judicial College (IJC), Mahkamah Agung RI"
 keywords:
   - open justice
   - access to justice
   - Indonesia
   - data governance
   - public value
+repository-code: "https://github.com/bsdkijc-dev/ma-open-justice-public-prosperity"
+identifiers:
+  - type: doi
+    value: "10.34740/kaggle/ds/13599933"
+    description: "Kaggle dataset: MA Open Justice Integration Observatory P1"
+  - type: url
+    value: "https://github.com/bsdkijc-dev/ma-open-justice-public-prosperity"
+    description: "GitHub repository"
